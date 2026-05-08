@@ -1,0 +1,13 @@
+<h1>calculadora</h1>
+<label>Numero 1:</label>
+<input type = "number"[(ngModel)]="n1"/>
+<br><br>
+<label>Numero 2:</label>
+<input type = "number" [(ngModel)]="n2"/>
+<br><br>
+<label>Resultado: {{resultado}}</label>
+<br><br>
+<input type = "button" value = "suma" (click)="sumar()"/>&nbsp;
+<input type = "button" value = "resta" (click)="restar()"/>&nbsp;
+<input type = "button" value = "multiplicacion" (click)="multiplicar()"/>&nbsp;
+<input type = "button" value = "division" (click)="dividir()"/>&nbsp;
